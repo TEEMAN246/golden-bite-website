@@ -4,61 +4,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Welcome to Golden Bite, where exceptional food meets unforgettable taste.">
-    <title>Golden Bite | Premium Dining</title>
+    <meta name="description" content="Golden Bite — Good food. Good mood. Discover delicious burgers, crispy fries and more.">
+    <title>Golden Bite | Good Food. Good Mood.</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <h2 class="logo">GOLDEN BITE</h2>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                GOLDEN<span>BITE.</span>
+            </a>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#menu" class="nav-button">Order Now</a>
         </nav>
     </header>
 
+    <!-- HERO SECTION -->
     <main>
-        <section id="home" class="hero">
-            <p class="tagline">THE ART OF GREAT TASTE</p>
+        <section class="hero" id="home">
 
-            <h1>Experience Food<br>Beyond Ordinary.</h1>
+            <div class="hero-content">
+                <p class="eyebrow">FRESH • TASTY • DELICIOUS</p>
 
-            <p class="intro">
-                Discover exceptional flavours,
-                crafted with passion and served
-                with elegance.
+                <h1>
+                    GOOD FOOD.
+                    <span>GOOD MOOD.</span>
+                </h1>
+
+                <p>
+                    Great taste, fresh ingredients and unforgettable
+                    flavour. Your next favourite meal starts here.
+                </p>
+
+                <a href="#menu" class="primary-button">
+                    Explore Our Menu
+                </a>
+
+                <p class="hero-note">
+                    Made for food lovers.
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="food-circle">
+                    <span>🍔</span>
+                </div>
+                <p>BIG FLAVOUR. BIG SMILES.</p>
+            </div>
+
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section" id="menu">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT WE SERVE</p>
+                <h2>Our Popular Menu</h2>
+                <p>Good food that makes every bite count.</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="menu-card">
+                    <div class="food-image">🍔</div>
+
+                    <div class="menu-info">
+                        <h3>Classic Burger</h3>
+                        <p>A delicious burger packed with flavour.</p>
+                        <span class="price">R65</span>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="food-image">🍟</div>
+
+                    <div class="menu-info">
+                        <h3>Golden Fries</h3>
+                        <p>Crispy, golden and perfectly seasoned.</p>
+                        <span class="price">R30</span>
+                    </div>
+                </article>
+
+                <article class="menu-card">
+                    <div class="food-image">🍔</div>
+
+                    <div class="menu-info">
+                        <h3>Double Cheese Burger</h3>
+                        <p>Double the goodness, double the flavour.</p>
+                        <span class="price">R85</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="demo-note">
+                Demonstration website: menu items and prices are fictional.
             </p>
 
-            <a href="#menu" class="button">EXPLORE OUR MENU</a>
         </section>
 
-        <section id="menu">
-            <h2>Our Menu</h2>
-            <p>Discover our signature selections.</p>
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>More Than Just Food</h2>
+            </div>
+
+            <p>
+                At Golden Bite, we believe great food brings people
+                together. Our goal is to make every meal enjoyable,
+                memorable and full of flavour.
+            </p>
+
         </section>
 
-        <section id="about">
-            <h2>Our Story</h2>
-            <p>At Golden Bite, every meal is an experience.</p>
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Craving Something Delicious?</h2>
+
+            <p>
+                Get in touch and discover your next favourite meal.
+            </p>
+
+            <a href="mailto:hello@example.com" class="primary-button">
+                Contact Us
+            </a>
+
         </section>
 
-        <section id="contact">
-            <h2>Visit Golden Bite</h2>
-            <p>We look forward to welcoming you.</p>
-        </section>
     </main>
 
+    <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Golden Bite. All rights reserved.</p>
+        <p>© 2026 Golden Bite. Demonstration website.</p>
+        <p>Good Food. Good Mood.</p>
     </footer>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
+
 </body>
 </html>
